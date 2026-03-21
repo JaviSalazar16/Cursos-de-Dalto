@@ -1,0 +1,46 @@
+div {
+    background-color: red;
+    width: 150px;
+    height: 20px;
+    margin: auto;
+    text-align: center;
+    
+}
+
+/*div {
+    /*Para recortar codigo
+
+    /*border-width: 5px;
+    /*border-color: transparent;
+    /*border-style:solid;
+
+    /*Se utilizar esta q esta abajo
+
+    /*border:3px solid black;
+    /*border-radius: 4px;
+*/
+
+/*div {
+    /*Para recortar asi: border-top: 5px solid blue;*/
+    /*border-top-width: 5px;
+    border-top-style: solid;
+    border-top-color: blue;
+
+    /*Para recortar asi: border-bottom: 2px dashed yellow;*/
+    /*border-bottom-width: 2px;
+    border-bottom-style: dashed;
+    border-bottom-color: yellow;
+}*/
+
+/*div {
+    border: 5px solid blue;
+    border-top-left-radius: 20px;
+    border-top-radius: 20px;
+    border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 10px;
+}*/
+/*Para decortar codigo se usa la de abajo y el border-radius funciona de acuerdo a las manecillas del reloj*/
+div {
+    border: 5px solid blue;
+    border-radius: 10px 50px;
+}
